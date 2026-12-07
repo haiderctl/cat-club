@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore eight popular cat breeds — Persian, Siamese, Maine Coon, Bengal, Ragdoll, British Shorthair, Scottish Fold and Sphynx.">
+  <title>Cat Breeds | The Cat Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="The Cat Club — home">
+        <span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>
+        <span>The Cat Club<small>For cat lovers</small></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-head">
+          <span class="logo"><span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>Menu</span>
+          <label for="nav-toggle" class="nav-close" aria-hidden="true">&times;</label>
+        </div>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-drop">
+            <a href="breeds.html" class="active" aria-current="page">Breeds</a>
+            <ul class="dropdown">
+              <li><a href="breeds.html#persian">Persian</a></li>
+              <li><a href="breeds.html#siamese">Siamese</a></li>
+              <li><a href="breeds.html#maine-coon">Maine Coon</a></li>
+              <li><a href="breeds.html#bengal">Bengal</a></li>
+              <li><a href="breeds.html#ragdoll">Ragdoll</a></li>
+              <li><a href="breeds.html#british-shorthair">British Shorthair</a></li>
+              <li><a href="breeds.html#scottish-fold">Scottish Fold</a></li>
+              <li><a href="breeds.html#sphynx">Sphynx</a></li>
+            </ul>
+          </li>
+          <li><a href="personalities.html">Personalities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li class="has-drop">
+            <a href="care.html">Care &amp; Facts</a>
+            <ul class="dropdown">
+              <li><a href="care.html#basics">🏠 Care basics</a></li>
+              <li><a href="care.html#nutrition">🐟 Feeding &amp; nutrition</a></li>
+              <li><a href="care.html#grooming">🪮 Grooming &amp; hygiene</a></li>
+              <li><a href="care.html#body-language">🐈 Body language</a></li>
+              <li><a href="care.html#facts">✨ Fun facts</a></li>
+              <li><a href="care.html#mistakes">⚠️ Common mistakes</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="nav-cta"><a href="about.html#contact">Join the Club</a></li>
+        </ul>
+        <div class="nav-extra">
+          <strong>Purr-fect to see you!</strong>
+          A cosy corner of the internet for everyone who has ever been adopted by a cat.
+        </div>
+      </nav>
+      <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <span class="paw-float p1" aria-hidden="true">🐾</span>
+      <span class="paw-float p2" aria-hidden="true">🐾</span>
+      <span class="paw-float p3" aria-hidden="true">🐾</span>
+      <span class="paw-float p4" aria-hidden="true">🐾</span>
+      <div class="container">
+        <span class="eyebrow">Cat breeds</span>
+        <h1>Meet the breeds</h1>
+        <p>Fluffy, sleek, spotted or completely bald — discover eight popular cat breeds, where they come from and what they are like to live with.</p>
+        <ol class="breadcrumbs"><li><a href="index.html">Home</a></li><li>Breeds</li></ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- CSS-only filter: radio buttons + :checked -->
+        <input type="radio" name="breed-filter" id="bf-all" class="tab-radio" checked>
+        <input type="radio" name="breed-filter" id="bf-long" class="tab-radio">
+        <input type="radio" name="breed-filter" id="bf-short" class="tab-radio">
+        <input type="radio" name="breed-filter" id="bf-hairless" class="tab-radio">
+
+        <div class="tab-labels" role="group" aria-label="Filter breeds by coat">
+          <label for="bf-all">🐱 All breeds</label>
+          <label for="bf-long">🦁 Long-haired</label>
+          <label for="bf-short">🐈 Short-haired</label>
+          <label for="bf-hairless">🍑 Hairless</label>
+        </div>
+
+        <div class="grid grid-3 breed-grid">
+
+          <article class="card breed-card long" id="persian">
+            <div class="card-media">
+              <img src="images/breeds/persian.jpg" alt="A white long-haired Persian cat" loading="lazy">
+              <span class="tag">Long-haired</span>
+            </div>
+            <div class="card-body">
+              <h3>Persian</h3>
+              <p class="origin">📍 Persia (modern-day Iran)</p>
+              <p>The glamorous lap cat of the feline world. Persians are calm, quiet companions who prefer a peaceful home and a soft cushion.</p>
+              <dl class="breed-facts">
+                <div><dt>Origin</dt><dd>Brought to Europe from Persia in the 1600s; refined in Britain.</dd></div>
+                <div><dt>Physical</dt><dd>Long, thick coat, round head, short nose, big round eyes and a sturdy body.</dd></div>
+                <div><dt>Temperament</dt><dd>Gentle, sweet, quiet and fond of routine.</dd></div>
+              </dl>
+              <div class="meters">
+                <span class="meter">Energy <i class="v25"></i></span>
+                <span class="meter">Affection <i class="v75"></i></span>
+                <span class="meter sage">Grooming <i class="v100"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card breed-card short" id="siamese">
+            <div class="card-media">
+              <img src="images/breeds/siamese.jpg" alt="A Siamese cat with a cream coat, dark points and blue eyes" loading="lazy">
+              <span class="tag sage">Short-haired</span>
+            </div>
+            <div class="card-body">
+              <h3>Siamese</h3>
+              <p class="origin">📍 Thailand (formerly Siam)</p>
+              <p>Talkative, clever and deeply social, the Siamese will happily tell you all about its day — loudly, and often.</p>
+              <dl class="breed-facts">
+                <div><dt>Origin</dt><dd>An ancient breed from Thailand, described in old manuscripts.</dd></div>
+                <div><dt>Physical</dt><dd>Slim body, wedge-shaped head, colour-point coat and almond-shaped blue eyes.</dd></div>
+                <div><dt>Temperament</dt><dd>Vocal, intelligent, playful and very people-focused.</dd></div>
+              </dl>
+              <div class="meters">
+                <span class="meter">Energy <i class="v85"></i></span>
+                <span class="meter">Affection <i class="v90"></i></span>
+                <span class="meter sage">Grooming <i class="v20"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card breed-card long" id="maine-coon">
+            <div class="card-media">
+              <img src="images/breeds/maine-coon.jpg" alt="A black silver tabby Maine Coon cat with a shaggy coat" loading="lazy">
+              <span class="tag">Long-haired</span>
+            </div>
+            <div class="card-body">
+              <h3>Maine Coon</h3>
+              <p class="origin">📍 Maine, United States</p>
+              <p>One of the largest domestic breeds, the Maine Coon is a true gentle giant — friendly, goofy and great with families.</p>
+              <dl class="breed-facts">
+                <div><dt>Origin</dt><dd>A natural breed that developed on farms in the US state of Maine.</dd></div>
+                <div><dt>Physical</dt><dd>Large, muscular body, shaggy water-resistant coat, tufted ears and a bushy tail.</dd></div>
+                <div><dt>Temperament</dt><dd>Sociable, gentle, playful and patient.</dd></div>
+              </dl>
+              <div class="meters">
+                <span class="meter">Energy <i class="v65"></i></span>
+                <span class="meter">Affection <i class="v80"></i></span>
+                <span class="meter sage">Grooming <i class="v60"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card breed-card short" id="bengal">
+            <div class="card-media">
+              <img src="images/breeds/bengal.jpg" alt="A spotted orange Bengal cat standing" loading="lazy">
+              <span class="tag sage">Short-haired</span>
+            </div>
+            <div class="card-body">
+              <h3>Bengal</h3>
+              <p class="origin">📍 United States</p>
+              <p>A mini leopard for your living room. Bengals are athletic, curious and need lots of play, climbing and puzzles.</p>
+              <dl class="breed-facts">
+                <div><dt>Origin</dt><dd>Developed in the US by crossing domestic cats with the Asian leopard cat.</dd></div>
+                <div><dt>Physical</dt><dd>Muscular build with a spotted or marbled coat that often has a glittery sheen.</dd></div>
+                <div><dt>Temperament</dt><dd>Energetic, confident, inquisitive — and often fascinated by water.</dd></div>
+              </dl>
+              <div class="meters">
+                <span class="meter">Energy <i class="v100"></i></span>
+                <span class="meter">Affection <i class="v60"></i></span>
+                <span class="meter sage">Grooming <i class="v20"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card breed-card long" id="ragdoll">
+            <div class="card-media">
+              <img src="images/breeds/ragdoll.jpg" alt="A fluffy Ragdoll cat with blue eyes" loading="lazy">
+              <span class="tag">Semi-long hair</span>
+            </div>
+            <div class="card-body">
+              <h3>Ragdoll</h3>
+              <p class="origin">📍 California, United States</p>
+              <p>Named for its habit of going floppy when picked up, the Ragdoll is a relaxed, trusting cat that adores its people.</p>
+              <dl class="breed-facts">
+                <div><dt>Origin</dt><dd>Developed in California in the 1960s.</dd></div>
+                <div><dt>Physical</dt><dd>Large body, silky semi-long coat, colour-point pattern and bright blue eyes.</dd></div>
+                <div><dt>Temperament</dt><dd>Docile, calm, affectionate; often follows owners from room to room.</dd></div>
+              </dl>
+              <div class="meters">
+                <span class="meter">Energy <i class="v40"></i></span>
+                <span class="meter">Affection <i class="v100"></i></span>
+                <span class="meter sage">Grooming <i class="v55"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card breed-card short" id="british-shorthair">
+            <div class="card-media">
+              <img src="images/breeds/british-shorthair.jpg" alt="A blue-grey British Shorthair cat with copper eyes" loading="lazy">
+              <span class="tag sage">Short-haired</span>
+            </div>
+            <div class="card-body">
+              <h3>British Shorthair</h3>
+              <p class="origin">📍 Great Britain</p>
+              <p>A round-faced teddy bear with a plush coat. Easygoing and dignified, it is loyal without being clingy.</p>
+              <dl class="breed-facts">
+                <div><dt>Origin</dt><dd>One of the oldest English breeds, descended from British street and farm cats.</dd></div>
+                <div><dt>Physical</dt><dd>Stocky body, dense plush coat (classic blue-grey), round face and copper eyes.</dd></div>
+                <div><dt>Temperament</dt><dd>Calm, patient, undemanding and quietly affectionate.</dd></div>
+              </dl>
+              <div class="meters">
+                <span class="meter">Energy <i class="v40"></i></span>
+                <span class="meter">Affection <i class="v60"></i></span>
+                <span class="meter sage">Grooming <i class="v30"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card breed-card short" id="scottish-fold">
+            <div class="card-media">
+              <img src="images/breeds/scottish-fold.jpg" alt="A Scottish Fold cat with folded ears at a cat show" loading="lazy">
+              <span class="tag sage">Short-haired</span>
+            </div>
+            <div class="card-body">
+              <h3>Scottish Fold</h3>
+              <p class="origin">📍 Scotland</p>
+              <p>Known for owl-like looks and forward-folded ears. Sweet and adaptable, Folds are happy to sit wherever you are.</p>
+              <dl class="breed-facts">
+                <div><dt>Origin</dt><dd>Traced back to a white barn cat called Susie, found in Scotland in 1961.</dd></div>
+                <div><dt>Physical</dt><dd>Folded ears, round head, big round eyes and a medium, rounded body.</dd></div>
+                <div><dt>Temperament</dt><dd>Gentle, quiet, loving and easygoing.</dd></div>
+              </dl>
+              <div class="meters">
+                <span class="meter">Energy <i class="v40"></i></span>
+                <span class="meter">Affection <i class="v75"></i></span>
+                <span class="meter sage">Grooming <i class="v30"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card breed-card hairless" id="sphynx">
+            <div class="card-media">
+              <img src="images/breeds/sphynx.jpg" alt="A hairless Sphynx cat" loading="lazy">
+              <span class="tag beige">Hairless</span>
+            </div>
+            <div class="card-body">
+              <h3>Sphynx</h3>
+              <p class="origin">📍 Toronto, Canada</p>
+              <p>Warm to the touch and full of personality, the Sphynx is an attention-loving extrovert that seeks out laps and sunbeams.</p>
+              <dl class="breed-facts">
+                <div><dt>Origin</dt><dd>Began with a naturally hairless kitten born in Toronto in 1966.</dd></div>
+                <div><dt>Physical</dt><dd>Little or no fur, wrinkled skin, large ears and a muscular body.</dd></div>
+                <div><dt>Temperament</dt><dd>Outgoing, energetic, cuddly and very curious.</dd></div>
+              </dl>
+              <div class="meters">
+                <span class="meter">Energy <i class="v80"></i></span>
+                <span class="meter">Affection <i class="v100"></i></span>
+                <span class="meter sage">Skin care <i class="v70"></i></span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- comparison table -->
+    <section class="section tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">At a glance</span>
+          <h2>Breed comparison</h2>
+          <p>A quick side-by-side look to help you find the breed that suits your lifestyle.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>Sizes and needs are typical for the breed — every individual cat is different.</caption>
+            <thead>
+              <tr><th scope="col">Breed</th><th scope="col">Coat</th><th scope="col">Size</th><th scope="col">Energy</th><th scope="col">Best for</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Persian</th><td>Long</td><td>Medium</td><td>Low</td><td>Quiet, calm homes</td></tr>
+              <tr><th scope="row">Siamese</th><td>Short</td><td>Medium</td><td>High</td><td>People who love a chatty companion</td></tr>
+              <tr><th scope="row">Maine Coon</th><td>Long</td><td>Large</td><td>Medium</td><td>Families and other pets</td></tr>
+              <tr><th scope="row">Bengal</th><td>Short</td><td>Medium</td><td>Very high</td><td>Active owners with time to play</td></tr>
+              <tr><th scope="row">Ragdoll</th><td>Semi-long</td><td>Large</td><td>Low–medium</td><td>Indoor living and lots of cuddles</td></tr>
+              <tr><th scope="row">British Shorthair</th><td>Short</td><td>Medium–large</td><td>Low–medium</td><td>Busy households</td></tr>
+              <tr><th scope="row">Scottish Fold</th><td>Short</td><td>Medium</td><td>Low–medium</td><td>Relaxed, gentle homes</td></tr>
+              <tr><th scope="row">Sphynx</th><td>Hairless</td><td>Medium</td><td>High</td><td>Owners who want a velcro cat</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note mt-lg">Thinking about a pedigree cat? Always choose a responsible, health-testing breeder — or visit your local shelter, where cats of every shape and personality are waiting for a home.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>
+            <span>The Cat Club</span>
+          </a>
+          <p>A digital community for cat lovers — celebrating breeds, personalities and the everyday magic of living with cats.</p>
+          <div class="socials" aria-label="Social media">
+            <a href="https://www.instagram.com/" aria-label="Instagram">IG</a>
+            <a href="https://www.facebook.com/" aria-label="Facebook">FB</a>
+            <a href="https://www.youtube.com/" aria-label="YouTube">YT</a>
+            <a href="https://www.pinterest.com/" aria-label="Pinterest">PI</a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="breeds.html">Cat Breeds</a></li>
+            <li><a href="personalities.html">Personalities</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <ul class="footer-links">
+            <li><a href="care.html">Cat Care</a></li>
+            <li><a href="care.html#facts">Cat Facts</a></li>
+            <li><a href="care.html#body-language">Body Language</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Say hello</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@thecatclub.example">hello@thecatclub.example</a></li>
+            <li><a href="about.html#contact">Contact page</a></li>
+            <li><a href="about.html#credits">Image credits</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 The Cat Club. Made with HTML, CSS &amp; lots of purrs.</span>
+        <span>Photos: Wikimedia Commons contributors — <a href="about.html#credits">see credits</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#" aria-label="Back to top">↑</a>
+</body>
+</html>

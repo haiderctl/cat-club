@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover six classic cat personality types, from the Sleepy Cat to the Mischievous Cat.">
+  <title>Cat Personalities | The Cat Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="The Cat Club — home">
+        <span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>
+        <span>The Cat Club<small>For cat lovers</small></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-head">
+          <span class="logo"><span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>Menu</span>
+          <label for="nav-toggle" class="nav-close" aria-hidden="true">&times;</label>
+        </div>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-drop">
+            <a href="breeds.html">Breeds</a>
+            <ul class="dropdown">
+              <li><a href="breeds.html#persian">Persian</a></li>
+              <li><a href="breeds.html#siamese">Siamese</a></li>
+              <li><a href="breeds.html#maine-coon">Maine Coon</a></li>
+              <li><a href="breeds.html#bengal">Bengal</a></li>
+              <li><a href="breeds.html#ragdoll">Ragdoll</a></li>
+              <li><a href="breeds.html#british-shorthair">British Shorthair</a></li>
+              <li><a href="breeds.html#scottish-fold">Scottish Fold</a></li>
+              <li><a href="breeds.html#sphynx">Sphynx</a></li>
+            </ul>
+          </li>
+          <li><a href="personalities.html" class="active" aria-current="page">Personalities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li class="has-drop">
+            <a href="care.html">Care &amp; Facts</a>
+            <ul class="dropdown">
+              <li><a href="care.html#basics">🏠 Care basics</a></li>
+              <li><a href="care.html#nutrition">🐟 Feeding &amp; nutrition</a></li>
+              <li><a href="care.html#grooming">🪮 Grooming &amp; hygiene</a></li>
+              <li><a href="care.html#body-language">🐈 Body language</a></li>
+              <li><a href="care.html#facts">✨ Fun facts</a></li>
+              <li><a href="care.html#mistakes">⚠️ Common mistakes</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="nav-cta"><a href="about.html#contact">Join the Club</a></li>
+        </ul>
+        <div class="nav-extra">
+          <strong>Purr-fect to see you!</strong>
+          A cosy corner of the internet for everyone who has ever been adopted by a cat.
+        </div>
+      </nav>
+      <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <span class="paw-float p1" aria-hidden="true">🐾</span>
+      <span class="paw-float p2" aria-hidden="true">🐾</span>
+      <span class="paw-float p3" aria-hidden="true">🐾</span>
+      <span class="paw-float p4" aria-hidden="true">🐾</span>
+      <div class="container">
+        <span class="eyebrow">Cat personalities</span>
+        <h1>Every cat is a character</h1>
+        <p>Some nap, some climb the curtains, some demand a lap the moment you sit down. Explore six classic feline personality types.</p>
+        <ol class="breadcrumbs"><li><a href="index.html">Home</a></li><li>Personalities</li></ol>
+      </div>
+    </section>
+
+    <!-- overview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">The six types</span>
+          <h2>Personalities at a glance</h2>
+          <p>Choose a card to jump to the full profile below.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card persona-card" id="sleepy">
+            <span class="big" aria-hidden="true">😴</span>
+            <h3>The Sleepy Cat</h3>
+            <p>A connoisseur of naps and warm sunbeams.</p>
+            <label for="pt-1" class="card-link">Read profile</label>
+          </article>
+          <article class="card persona-card" id="playful">
+            <span class="big" aria-hidden="true">🧶</span>
+            <h3>The Playful Cat</h3>
+            <p>Turns every bottle cap into a hunting trophy.</p>
+            <label for="pt-2" class="card-link">Read profile</label>
+          </article>
+          <article class="card persona-card" id="curious">
+            <span class="big" aria-hidden="true">🔍</span>
+            <h3>The Curious Explorer</h3>
+            <p>No cupboard, box or bookshelf left unchecked.</p>
+            <label for="pt-3" class="card-link">Read profile</label>
+          </article>
+          <article class="card persona-card" id="independent">
+            <span class="big" aria-hidden="true">👑</span>
+            <h3>The Independent Cat</h3>
+            <p>Loves you — on their own schedule.</p>
+            <label for="pt-4" class="card-link">Read profile</label>
+          </article>
+          <article class="card persona-card" id="affectionate">
+            <span class="big" aria-hidden="true">💗</span>
+            <h3>The Affectionate Cat</h3>
+            <p>A purring shadow that lives for cuddles.</p>
+            <label for="pt-5" class="card-link">Read profile</label>
+          </article>
+          <article class="card persona-card" id="mischievous">
+            <span class="big" aria-hidden="true">😼</span>
+            <h3>The Mischievous Cat</h3>
+            <p>Knocks things off tables purely for science.</p>
+            <label for="pt-6" class="card-link">Read profile</label>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- detailed profiles: CSS-only tabs -->
+    <section class="section tinted" id="profiles">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Full profiles</span>
+          <h2>Get to know each personality</h2>
+          <p>Pick a tab to read the profile — no JavaScript, just CSS magic.</p>
+        </div>
+
+        <input type="radio" name="persona-tabs" id="pt-1" class="tab-radio" checked>
+        <input type="radio" name="persona-tabs" id="pt-2" class="tab-radio">
+        <input type="radio" name="persona-tabs" id="pt-3" class="tab-radio">
+        <input type="radio" name="persona-tabs" id="pt-4" class="tab-radio">
+        <input type="radio" name="persona-tabs" id="pt-5" class="tab-radio">
+        <input type="radio" name="persona-tabs" id="pt-6" class="tab-radio">
+
+        <div class="tab-labels" role="group" aria-label="Choose a personality">
+          <label for="pt-1">😴 Sleepy</label>
+          <label for="pt-2">🧶 Playful</label>
+          <label for="pt-3">🔍 Explorer</label>
+          <label for="pt-4">👑 Independent</label>
+          <label for="pt-5">💗 Affectionate</label>
+          <label for="pt-6">😼 Mischievous</label>
+        </div>
+
+        <div class="tab-panels">
+          <article class="tab-panel" id="panel-1">
+            <div class="persona-panel">
+              <figure>
+                <img src="images/personalities/sleepy.jpg" alt="A tabby cat mid-yawn" loading="lazy">
+                <figcaption>😴 Nap level: expert</figcaption>
+              </figure>
+              <div>
+                <span class="eyebrow">Personality 01</span>
+                <h3>The Sleepy Cat</h3>
+                <p>The Sleepy Cat has mastered the art of relaxation. Whether it is a patch of afternoon sun, a freshly washed pile of laundry or the exact spot you were about to sit, this cat will find it — and fall asleep there.</p>
+                <p class="quote">“Wake me when dinner is served. Actually, bring it to me.”</p>
+                <ul class="trait-list">
+                  <li>Sleeps 16+ hours a day</li>
+                  <li>Always finds the warmest spot</li>
+                  <li>Perfects the “loaf” position</li>
+                  <li>Slow, sleepy blinks</li>
+                  <li>Most active at dawn and dusk</li>
+                  <li>Easygoing and calm</li>
+                </ul>
+                <div class="vibe"><span class="tag">Calm</span><span class="tag sage">Low energy</span><span class="tag beige">Cosy</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="tab-panel" id="panel-2">
+            <div class="persona-panel">
+              <figure>
+                <img src="images/personalities/playful.jpg" alt="A kitten chasing a ball" loading="lazy">
+                <figcaption>🧶 Zoomies: daily</figcaption>
+              </figure>
+              <div>
+                <span class="eyebrow">Personality 02</span>
+                <h3>The Playful Cat</h3>
+                <p>Full of bounce and boundless energy, the Playful Cat sees a toy in everything: shoelaces, paper balls, your fingers under the blanket. Play is how cats practise hunting, and this one takes training very seriously.</p>
+                <p class="quote">“Is that a hair tie? It is mine now.”</p>
+                <ul class="trait-list">
+                  <li>Midnight “zoomies” sprints</li>
+                  <li>Pounces on moving objects</li>
+                  <li>Loves wand and feather toys</li>
+                  <li>Brings you toys to throw</li>
+                  <li>Needs daily play sessions</li>
+                  <li>Often young at heart</li>
+                </ul>
+                <div class="vibe"><span class="tag">Energetic</span><span class="tag sage">Fun</span><span class="tag beige">Kitten spirit</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="tab-panel" id="panel-3">
+            <div class="persona-panel">
+              <figure>
+                <img src="images/personalities/curious.jpg" alt="A cat climbing a tree trunk" loading="lazy">
+                <figcaption>🔍 Curiosity: maximum</figcaption>
+              </figure>
+              <div>
+                <span class="eyebrow">Personality 03</span>
+                <h3>The Curious Explorer</h3>
+                <p>The Explorer must inspect every new box, bag and open cupboard. They climb to the highest point in the room, follow you into every space and investigate every unusual sound. Life is one long adventure.</p>
+                <p class="quote">“A closed door is simply a mystery waiting to be solved.”</p>
+                <ul class="trait-list">
+                  <li>Climbs to the highest shelf</li>
+                  <li>Sniffs every shopping bag</li>
+                  <li>Opens cupboards and drawers</li>
+                  <li>Watches birds for hours</li>
+                  <li>Loves cat trees and windows</li>
+                  <li>Clever and quick to learn</li>
+                </ul>
+                <div class="vibe"><span class="tag">Inquisitive</span><span class="tag sage">Brave</span><span class="tag beige">Clever</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="tab-panel" id="panel-4">
+            <div class="persona-panel">
+              <figure>
+                <img src="images/personalities/independent.jpg" alt="An orange tabby sitting alone on autumn leaves" loading="lazy">
+                <figcaption>👑 Attitude: royal</figcaption>
+              </figure>
+              <div>
+                <span class="eyebrow">Personality 04</span>
+                <h3>The Independent Cat</h3>
+                <p>Confident and self-assured, the Independent Cat enjoys your company but does not need constant attention. They choose when to sit with you — and that makes every head bump feel like a special honour.</p>
+                <p class="quote">“I will be affectionate at 3:17 pm. Please be available.”</p>
+                <ul class="trait-list">
+                  <li>Prefers their own space</li>
+                  <li>Cuddles on their own terms</li>
+                  <li>Happy home alone for a while</li>
+                  <li>Observes from a distance</li>
+                  <li>Quietly loyal</li>
+                  <li>Dislikes being picked up</li>
+                </ul>
+                <div class="vibe"><span class="tag">Confident</span><span class="tag sage">Self-reliant</span><span class="tag beige">Dignified</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="tab-panel" id="panel-5">
+            <div class="persona-panel">
+              <figure>
+                <img src="images/personalities/affectionate.jpg" alt="Two cats cuddled up together" loading="lazy">
+                <figcaption>💗 Cuddle meter: full</figcaption>
+              </figure>
+              <div>
+                <span class="eyebrow">Personality 05</span>
+                <h3>The Affectionate Cat</h3>
+                <p>The Affectionate Cat is a purring shadow. They greet you at the door, sleep beside your pillow and knead happily on your lap. Head bumps, slow blinks and gentle chirps are their love language.</p>
+                <p class="quote">“Your lap looks lonely. I have fixed that.”</p>
+                <ul class="trait-list">
+                  <li>Greets you at the door</li>
+                  <li>Kneads with happy paws</li>
+                  <li>Loud, rumbling purrs</li>
+                  <li>Follows you room to room</li>
+                  <li>Loves gentle brushing</li>
+                  <li>Head bumps and slow blinks</li>
+                </ul>
+                <div class="vibe"><span class="tag">Loving</span><span class="tag sage">Social</span><span class="tag beige">Gentle</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="tab-panel" id="panel-6">
+            <div class="persona-panel">
+              <figure>
+                <img src="images/personalities/mischievous.jpg" alt="A black kitten sticking its tongue out from a box" loading="lazy">
+                <figcaption>😼 Chaos level: high</figcaption>
+              </figure>
+              <div>
+                <span class="eyebrow">Personality 06</span>
+                <h3>The Mischievous Cat</h3>
+                <p>Cheeky, clever and endlessly entertaining, the Mischievous Cat tests gravity by pushing things off tables, steals your seat and hides in places you never imagined. Mischief usually means boredom — so give them puzzles!</p>
+                <p class="quote">“That glass was too close to the edge. I was helping.”</p>
+                <ul class="trait-list">
+                  <li>Knocks items off surfaces</li>
+                  <li>Steals socks and pens</li>
+                  <li>Hides in boxes and bags</li>
+                  <li>Ambushes ankles</li>
+                  <li>Loves puzzle feeders</li>
+                  <li>Charming when caught</li>
+                </ul>
+                <div class="vibe"><span class="tag">Cheeky</span><span class="tag sage">Clever</span><span class="tag beige">Entertaining</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow">Good to know</span>
+          <h2>What shapes a cat's personality?</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card icon-card"><span class="ico" aria-hidden="true">🧬</span><h3>Genetics</h3><p>Breed and parents influence how bold, chatty or relaxed a cat tends to be.</p></div>
+          <div class="card icon-card"><span class="ico" aria-hidden="true">🍼</span><h3>Kittenhood</h3><p>Gentle handling between 2 and 7 weeks of age helps kittens grow into confident cats.</p></div>
+          <div class="card icon-card"><span class="ico" aria-hidden="true">🏡</span><h3>Environment</h3><p>Routine, enrichment and a safe home bring out a cat's best side.</p></div>
+        </div>
+        <p class="note mt-lg">Most cats are a mix of several types — a sleepy cat by day can become a mischievous explorer at 3 am!</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>
+            <span>The Cat Club</span>
+          </a>
+          <p>A digital community for cat lovers — celebrating breeds, personalities and the everyday magic of living with cats.</p>
+          <div class="socials" aria-label="Social media">
+            <a href="https://www.instagram.com/" aria-label="Instagram">IG</a>
+            <a href="https://www.facebook.com/" aria-label="Facebook">FB</a>
+            <a href="https://www.youtube.com/" aria-label="YouTube">YT</a>
+            <a href="https://www.pinterest.com/" aria-label="Pinterest">PI</a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="breeds.html">Cat Breeds</a></li>
+            <li><a href="personalities.html">Personalities</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <ul class="footer-links">
+            <li><a href="care.html">Cat Care</a></li>
+            <li><a href="care.html#facts">Cat Facts</a></li>
+            <li><a href="care.html#body-language">Body Language</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Say hello</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@thecatclub.example">hello@thecatclub.example</a></li>
+            <li><a href="about.html#contact">Contact page</a></li>
+            <li><a href="about.html#credits">Image credits</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 The Cat Club. Made with HTML, CSS &amp; lots of purrs.</span>
+        <span>Photos: Wikimedia Commons contributors — <a href="about.html#credits">see credits</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#" aria-label="Back to top">↑</a>
+</body>
+</html>

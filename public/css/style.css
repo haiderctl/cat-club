@@ -1,5 +1,5 @@
 /* =========================================================
-   THE CAT CLUB — main stylesheet
+   THE CAT CLUB: main stylesheet
    Pure CSS3: no JavaScript anywhere on the site.
    ---------------------------------------------------------
    1.  Design tokens
@@ -136,7 +136,7 @@ a:hover { color: var(--pink-deep); }
   color: var(--pink-deep);
   margin-bottom: 14px;
 }
-.eyebrow::before { content: "🐾"; font-size: 0.95rem; letter-spacing: 0; }
+.eyebrow::before { content: "\f1b0"; font-family: "Font Awesome 6 Free"; font-weight: 900; font-size: 0.85rem; letter-spacing: 0; }
 
 .lead { font-size: 1.2rem; color: var(--muted); }
 
@@ -243,7 +243,7 @@ a:hover { color: var(--pink-deep); }
   gap: 20px;
 }
 
-/* logo — a cat face drawn entirely with CSS */
+/* logo: a cat face drawn entirely with CSS */
 .logo {
   display: inline-flex;
   align-items: center;
@@ -1003,7 +1003,7 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
   gap: 10px 20px;
 }
 .trait-list li { display: flex; gap: 10px; font-size: 0.97rem; }
-.trait-list li::before { content: "🐾"; font-size: 0.85rem; padding-top: 3px; }
+.trait-list li::before { content: "\f1b0"; font-family: "Font Awesome 6 Free"; font-weight: 900; font-size: 0.75rem; padding-top: 5px; color: var(--pink-deep); }
 .vibe {
   display: flex;
   flex-wrap: wrap;
@@ -1193,7 +1193,7 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
 .icon-card h3 { font-size: 1.2rem; }
 .icon-card p { margin: 0; }
 
-/* accordion — built on <details>/<summary>, styled with CSS only */
+/* accordion: built on <details>/<summary>, styled with CSS only */
 .accordion { display: grid; gap: 14px; }
 .accordion details {
   background: var(--white);
@@ -1283,7 +1283,8 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
 }
 .checklist input:checked { counter-increment: done; }
 .checklist input:checked + label::before {
-  content: "✓";
+  content: "\f00c";
+  font-family: "Font Awesome 6 Free";
   display: grid;
   place-items: center;
   color: var(--white);
@@ -1302,7 +1303,7 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
   background: var(--beige-soft);
   border-radius: 14px;
 }
-.checklist .tally::before { content: "Today's progress: " counter(done) " of 8 done 🐾"; }
+.checklist .tally::before { content: "Today's progress: " counter(done) " of 8 done"; }
 
 /* body language grid */
 .signal-card { padding: 26px; }
@@ -1380,7 +1381,7 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
   border-left: 5px solid var(--sage-deep);
   font-size: 0.96rem;
 }
-.note::before { content: "💡"; font-size: 1.3rem; }
+.note::before { content: "\f0eb"; font-family: "Font Awesome 6 Free"; font-weight: 900; font-size: 1.2rem; color: var(--sage-deep); padding-top: 2px; }
 
 /* ---------- 12. About page ---------- */
 .timeline {
@@ -1401,8 +1402,7 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
 }
 .timeline li { position: relative; padding: 0 0 34px 70px; }
 .timeline li:last-child { padding-bottom: 0; }
-.timeline li::before {
-  content: attr(data-icon);
+.timeline .tl-ico {
   position: absolute;
   left: 0;
   top: 0;
@@ -1414,9 +1414,10 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
   background: var(--white);
   border: 3px solid var(--pink);
   font-size: 1.2rem;
+  color: var(--choc);
   transition: transform 0.4s var(--ease);
 }
-.timeline li:hover::before { transform: scale(1.15) rotate(-10deg); }
+.timeline li:hover .tl-ico { transform: scale(1.15) rotate(-10deg); }
 .timeline h3 { font-size: 1.2rem; margin-bottom: 4px; }
 .timeline .when { font-family: var(--font-ui); font-size: 0.8rem; color: var(--pink-deep); font-weight: 600; letter-spacing: 0.06em; }
 
@@ -1764,7 +1765,7 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
   .nav-toggle:checked ~ .site-nav .nav-list > li:nth-child(6) { transition-delay: 0.25s; }
   .nav-toggle:checked ~ .site-nav .nav-list > li:nth-child(7) { transition-delay: 0.3s; }
 
-  /* on touch screens the sub-menus are always visible — no hover needed */
+  /* on touch screens the sub-menus are always visible, no hover needed */
   .has-drop > a::after { display: none; }
   .dropdown {
     position: static;
@@ -1913,3 +1914,35 @@ label.card-link { cursor: pointer; display: inline-block; margin-top: 14px; }
   .dropdown { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4px; }
   .dropdown a { padding: 6px 10px; font-size: 0.86rem; }
 }
+
+/* ---------- 18. Icons (Font Awesome icon font, loaded as CSS) ---------- */
+.fa-solid,
+.fa-brands { line-height: 1; }
+.feature-list .ico,
+.icon-card .ico,
+.contact-card .ico,
+.float-card .emoji,
+.grooming-panel .ico-xl { color: var(--choc); }
+.feature-list .ico { font-size: 1.15rem; }
+.icon-card .ico { font-size: 1.4rem; }
+.contact-card .ico { font-size: 1.15rem; }
+.float-card .emoji { font-size: 1.05rem; color: var(--pink-deep); }
+.grooming-panel .ico-xl { font-size: 2.6rem; }
+.flip-front .big,
+.persona-card .big { color: var(--pink-deep); }
+.flip-front .big { font-size: 2.3rem; }
+.persona-card .big { font-size: 2.3rem; }
+.paw-float { color: var(--choc); }
+.tab-labels label .fa-solid { font-size: 0.9em; }
+.dropdown a .fa-solid { width: 18px; text-align: center; color: var(--pink-deep); }
+.breed-card .origin .fa-solid { margin-right: 4px; }
+.persona-panel figcaption .fa-solid { color: var(--pink-deep); margin-right: 4px; }
+.checklist h3 .fa-solid { color: var(--sage-deep); margin-right: 6px; }
+.care-nav a .fa-solid { margin-right: 6px; color: var(--pink-deep); }
+.socials a { font-size: 1.05rem; }
+.lb-close,
+.lb-prev,
+.lb-next,
+.to-top,
+.nav-close { font-size: 1.1rem; }
+.tile .zoom-ico { font-size: 0.85rem; color: var(--choc); }

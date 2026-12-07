@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore eight popular cat breeds — Persian, Siamese, Maine Coon, Bengal, Ragdoll, British Shorthair, Scottish Fold and Sphynx.">
+  <meta name="description" content="Explore eight popular cat breeds: Persian, Siamese, Maine Coon, Bengal, Ragdoll, British Shorthair, Scottish Fold and Sphynx.">
   <title>Cat Breeds | The Cat Club</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,7 +17,7 @@
   <!-- ================= HEADER / NAVIGATION ================= -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="The Cat Club — home">
+      <a class="logo" href="index.html" aria-label="The Cat Club home page">
         <span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>
         <span>The Cat Club<small>For cat lovers</small></span>
       </a>
@@ -27,7 +28,7 @@
       <nav class="site-nav" aria-label="Main navigation">
         <div class="nav-head">
           <span class="logo"><span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>Menu</span>
-          <label for="nav-toggle" class="nav-close" aria-hidden="true">&times;</label>
+          <label for="nav-toggle" class="nav-close" aria-hidden="true"><i class="fa-solid fa-xmark"></i></label>
         </div>
         <ul class="nav-list">
           <li><a href="index.html">Home</a></li>
@@ -49,12 +50,12 @@
           <li class="has-drop">
             <a href="care.html">Care &amp; Facts</a>
             <ul class="dropdown">
-              <li><a href="care.html#basics">🏠 Care basics</a></li>
-              <li><a href="care.html#nutrition">🐟 Feeding &amp; nutrition</a></li>
-              <li><a href="care.html#grooming">🪮 Grooming &amp; hygiene</a></li>
-              <li><a href="care.html#body-language">🐈 Body language</a></li>
-              <li><a href="care.html#facts">✨ Fun facts</a></li>
-              <li><a href="care.html#mistakes">⚠️ Common mistakes</a></li>
+              <li><a href="care.html#basics"><i class="fa-solid fa-house" aria-hidden="true"></i> Care basics</a></li>
+              <li><a href="care.html#nutrition"><i class="fa-solid fa-fish" aria-hidden="true"></i> Feeding &amp; nutrition</a></li>
+              <li><a href="care.html#grooming"><i class="fa-solid fa-brush" aria-hidden="true"></i> Grooming &amp; hygiene</a></li>
+              <li><a href="care.html#body-language"><i class="fa-solid fa-cat" aria-hidden="true"></i> Body language</a></li>
+              <li><a href="care.html#facts"><i class="fa-solid fa-star" aria-hidden="true"></i> Fun facts</a></li>
+              <li><a href="care.html#mistakes"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Common mistakes</a></li>
             </ul>
           </li>
           <li><a href="about.html">About</a></li>
@@ -71,14 +72,14 @@
 
   <main id="main">
     <section class="page-banner">
-      <span class="paw-float p1" aria-hidden="true">🐾</span>
-      <span class="paw-float p2" aria-hidden="true">🐾</span>
-      <span class="paw-float p3" aria-hidden="true">🐾</span>
-      <span class="paw-float p4" aria-hidden="true">🐾</span>
+      <span class="paw-float p1" aria-hidden="true"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
+      <span class="paw-float p2" aria-hidden="true"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
+      <span class="paw-float p3" aria-hidden="true"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
+      <span class="paw-float p4" aria-hidden="true"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
       <div class="container">
         <span class="eyebrow">Cat breeds</span>
         <h1>Meet the breeds</h1>
-        <p>Fluffy, sleek, spotted or completely bald — discover eight popular cat breeds, where they come from and what they are like to live with.</p>
+        <p>Fluffy, sleek, spotted or completely bald, discover eight popular cat breeds, where they come from and what they are like to live with.</p>
         <ol class="breadcrumbs"><li><a href="index.html">Home</a></li><li>Breeds</li></ol>
       </div>
     </section>
@@ -92,10 +93,10 @@
         <input type="radio" name="breed-filter" id="bf-hairless" class="tab-radio">
 
         <div class="tab-labels" role="group" aria-label="Filter breeds by coat">
-          <label for="bf-all">🐱 All breeds</label>
-          <label for="bf-long">🦁 Long-haired</label>
-          <label for="bf-short">🐈 Short-haired</label>
-          <label for="bf-hairless">🍑 Hairless</label>
+          <label for="bf-all"><i class="fa-solid fa-cat" aria-hidden="true"></i> All breeds</label>
+          <label for="bf-long"><i class="fa-solid fa-wind" aria-hidden="true"></i> Long-haired</label>
+          <label for="bf-short"><i class="fa-solid fa-cat" aria-hidden="true"></i> Short-haired</label>
+          <label for="bf-hairless"><i class="fa-solid fa-sun" aria-hidden="true"></i> Hairless</label>
         </div>
 
         <div class="grid grid-3 breed-grid">
@@ -107,7 +108,7 @@
             </div>
             <div class="card-body">
               <h3>Persian</h3>
-              <p class="origin">📍 Persia (modern-day Iran)</p>
+              <p class="origin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Persia (modern-day Iran)</p>
               <p>The glamorous lap cat of the feline world. Persians are calm, quiet companions who prefer a peaceful home and a soft cushion.</p>
               <dl class="breed-facts">
                 <div><dt>Origin</dt><dd>Brought to Europe from Persia in the 1600s; refined in Britain.</dd></div>
@@ -129,8 +130,8 @@
             </div>
             <div class="card-body">
               <h3>Siamese</h3>
-              <p class="origin">📍 Thailand (formerly Siam)</p>
-              <p>Talkative, clever and deeply social, the Siamese will happily tell you all about its day — loudly, and often.</p>
+              <p class="origin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Thailand (formerly Siam)</p>
+              <p>Talkative, clever and deeply social, the Siamese will happily tell you all about its day, loudly and often.</p>
               <dl class="breed-facts">
                 <div><dt>Origin</dt><dd>An ancient breed from Thailand, described in old manuscripts.</dd></div>
                 <div><dt>Physical</dt><dd>Slim body, wedge-shaped head, colour-point coat and almond-shaped blue eyes.</dd></div>
@@ -151,8 +152,8 @@
             </div>
             <div class="card-body">
               <h3>Maine Coon</h3>
-              <p class="origin">📍 Maine, United States</p>
-              <p>One of the largest domestic breeds, the Maine Coon is a true gentle giant — friendly, goofy and great with families.</p>
+              <p class="origin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Maine, United States</p>
+              <p>One of the largest domestic breeds, the Maine Coon is a true gentle giant: friendly, goofy and great with families.</p>
               <dl class="breed-facts">
                 <div><dt>Origin</dt><dd>A natural breed that developed on farms in the US state of Maine.</dd></div>
                 <div><dt>Physical</dt><dd>Large, muscular body, shaggy water-resistant coat, tufted ears and a bushy tail.</dd></div>
@@ -173,12 +174,12 @@
             </div>
             <div class="card-body">
               <h3>Bengal</h3>
-              <p class="origin">📍 United States</p>
+              <p class="origin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> United States</p>
               <p>A mini leopard for your living room. Bengals are athletic, curious and need lots of play, climbing and puzzles.</p>
               <dl class="breed-facts">
                 <div><dt>Origin</dt><dd>Developed in the US by crossing domestic cats with the Asian leopard cat.</dd></div>
                 <div><dt>Physical</dt><dd>Muscular build with a spotted or marbled coat that often has a glittery sheen.</dd></div>
-                <div><dt>Temperament</dt><dd>Energetic, confident, inquisitive — and often fascinated by water.</dd></div>
+                <div><dt>Temperament</dt><dd>Energetic, confident, inquisitive, and often fascinated by water.</dd></div>
               </dl>
               <div class="meters">
                 <span class="meter">Energy <i class="v100"></i></span>
@@ -195,7 +196,7 @@
             </div>
             <div class="card-body">
               <h3>Ragdoll</h3>
-              <p class="origin">📍 California, United States</p>
+              <p class="origin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> California, United States</p>
               <p>Named for its habit of going floppy when picked up, the Ragdoll is a relaxed, trusting cat that adores its people.</p>
               <dl class="breed-facts">
                 <div><dt>Origin</dt><dd>Developed in California in the 1960s.</dd></div>
@@ -217,7 +218,7 @@
             </div>
             <div class="card-body">
               <h3>British Shorthair</h3>
-              <p class="origin">📍 Great Britain</p>
+              <p class="origin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Great Britain</p>
               <p>A round-faced teddy bear with a plush coat. Easygoing and dignified, it is loyal without being clingy.</p>
               <dl class="breed-facts">
                 <div><dt>Origin</dt><dd>One of the oldest English breeds, descended from British street and farm cats.</dd></div>
@@ -239,7 +240,7 @@
             </div>
             <div class="card-body">
               <h3>Scottish Fold</h3>
-              <p class="origin">📍 Scotland</p>
+              <p class="origin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Scotland</p>
               <p>Known for owl-like looks and forward-folded ears. Sweet and adaptable, Folds are happy to sit wherever you are.</p>
               <dl class="breed-facts">
                 <div><dt>Origin</dt><dd>Traced back to a white barn cat called Susie, found in Scotland in 1961.</dd></div>
@@ -261,7 +262,7 @@
             </div>
             <div class="card-body">
               <h3>Sphynx</h3>
-              <p class="origin">📍 Toronto, Canada</p>
+              <p class="origin"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toronto, Canada</p>
               <p>Warm to the touch and full of personality, the Sphynx is an attention-loving extrovert that seeks out laps and sunbeams.</p>
               <dl class="breed-facts">
                 <div><dt>Origin</dt><dd>Began with a naturally hairless kitten born in Toronto in 1966.</dd></div>
@@ -290,7 +291,7 @@
         </div>
         <div class="table-wrap">
           <table>
-            <caption>Sizes and needs are typical for the breed — every individual cat is different.</caption>
+            <caption>Sizes and needs are typical for the breed, but every individual cat is different.</caption>
             <thead>
               <tr><th scope="col">Breed</th><th scope="col">Coat</th><th scope="col">Size</th><th scope="col">Energy</th><th scope="col">Best for</th></tr>
             </thead>
@@ -306,7 +307,7 @@
             </tbody>
           </table>
         </div>
-        <p class="note mt-lg">Thinking about a pedigree cat? Always choose a responsible, health-testing breeder — or visit your local shelter, where cats of every shape and personality are waiting for a home.</p>
+        <p class="note mt-lg">Thinking about a pedigree cat? Always choose a responsible, health-testing breeder, or visit your local shelter, where cats of every shape and personality are waiting for a home.</p>
       </div>
     </section>
   </main>
@@ -320,12 +321,12 @@
             <span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>
             <span>The Cat Club</span>
           </a>
-          <p>A digital community for cat lovers — celebrating breeds, personalities and the everyday magic of living with cats.</p>
+          <p>A digital community for cat lovers, celebrating breeds, personalities and the everyday magic of living with cats.</p>
           <div class="socials" aria-label="Social media">
-            <a href="https://www.instagram.com/" aria-label="Instagram">IG</a>
-            <a href="https://www.facebook.com/" aria-label="Facebook">FB</a>
-            <a href="https://www.youtube.com/" aria-label="YouTube">YT</a>
-            <a href="https://www.pinterest.com/" aria-label="Pinterest">PI</a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
           </div>
         </div>
         <div>
@@ -357,11 +358,11 @@
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 The Cat Club. Made with HTML, CSS &amp; lots of purrs.</span>
-        <span>Photos: Wikimedia Commons contributors — <a href="about.html#credits">see credits</a></span>
+        <span>Photos: Wikimedia Commons contributors, <a href="about.html#credits">see credits</a></span>
       </div>
     </div>
   </footer>
 
-  <a class="to-top" href="#" aria-label="Back to top">↑</a>
+  <a class="to-top" href="#" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
 </body>
 </html>

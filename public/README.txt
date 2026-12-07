@@ -27,6 +27,8 @@ FOLDER STRUCTURE
     README.txt
 
 The logo is drawn entirely with CSS (no image file needed).
+Icons come from the free Font Awesome 6 icon font, loaded as a CSS stylesheet
+from cdnjs (no JavaScript). An internet connection is needed for icons and fonts.
 
 CSS-ONLY FEATURES
 -----------------

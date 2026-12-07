@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,7 +17,7 @@
   <!-- ================= HEADER / NAVIGATION ================= -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="The Cat Club — home">
+      <a class="logo" href="index.html" aria-label="The Cat Club home page">
         <span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>
         <span>The Cat Club<small>For cat lovers</small></span>
       </a>
@@ -27,7 +28,7 @@
       <nav class="site-nav" aria-label="Main navigation">
         <div class="nav-head">
           <span class="logo"><span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>Menu</span>
-          <label for="nav-toggle" class="nav-close" aria-hidden="true">&times;</label>
+          <label for="nav-toggle" class="nav-close" aria-hidden="true"><i class="fa-solid fa-xmark"></i></label>
         </div>
         <ul class="nav-list">
           <li><a href="index.html">Home</a></li>
@@ -49,12 +50,12 @@
           <li class="has-drop">
             <a href="care.html">Care &amp; Facts</a>
             <ul class="dropdown">
-              <li><a href="care.html#basics">🏠 Care basics</a></li>
-              <li><a href="care.html#nutrition">🐟 Feeding &amp; nutrition</a></li>
-              <li><a href="care.html#grooming">🪮 Grooming &amp; hygiene</a></li>
-              <li><a href="care.html#body-language">🐈 Body language</a></li>
-              <li><a href="care.html#facts">✨ Fun facts</a></li>
-              <li><a href="care.html#mistakes">⚠️ Common mistakes</a></li>
+              <li><a href="care.html#basics"><i class="fa-solid fa-house" aria-hidden="true"></i> Care basics</a></li>
+              <li><a href="care.html#nutrition"><i class="fa-solid fa-fish" aria-hidden="true"></i> Feeding &amp; nutrition</a></li>
+              <li><a href="care.html#grooming"><i class="fa-solid fa-brush" aria-hidden="true"></i> Grooming &amp; hygiene</a></li>
+              <li><a href="care.html#body-language"><i class="fa-solid fa-cat" aria-hidden="true"></i> Body language</a></li>
+              <li><a href="care.html#facts"><i class="fa-solid fa-star" aria-hidden="true"></i> Fun facts</a></li>
+              <li><a href="care.html#mistakes"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Common mistakes</a></li>
             </ul>
           </li>
           <li><a href="about.html">About</a></li>
@@ -71,10 +72,10 @@
 
   <main id="main">
     <section class="page-banner">
-      <span class="paw-float p1" aria-hidden="true">🐾</span>
-      <span class="paw-float p2" aria-hidden="true">🐾</span>
-      <span class="paw-float p3" aria-hidden="true">🐾</span>
-      <span class="paw-float p4" aria-hidden="true">🐾</span>
+      <span class="paw-float p1" aria-hidden="true"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
+      <span class="paw-float p2" aria-hidden="true"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
+      <span class="paw-float p3" aria-hidden="true"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
+      <span class="paw-float p4" aria-hidden="true"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
       <div class="container">
         <span class="eyebrow">Cat gallery</span>
         <h1>The cutest corner of the club</h1>
@@ -95,13 +96,13 @@
         <input type="radio" name="gallery-filter" id="gf-breeds" class="tab-radio">
 
         <div class="tab-labels" role="group" aria-label="Filter photos by category">
-          <label for="gf-all">✨ All</label>
-          <label for="gf-kittens">🍼 Kittens</label>
-          <label for="gf-fluffy">☁️ Fluffy</label>
-          <label for="gf-funny">😹 Funny</label>
-          <label for="gf-sleeping">😴 Sleeping</label>
-          <label for="gf-playful">🧶 Playful</label>
-          <label for="gf-breeds">🐈 Breeds</label>
+          <label for="gf-all"><i class="fa-solid fa-star" aria-hidden="true"></i> All</label>
+          <label for="gf-kittens"><i class="fa-solid fa-baby" aria-hidden="true"></i> Kittens</label>
+          <label for="gf-fluffy"><i class="fa-solid fa-cloud" aria-hidden="true"></i> Fluffy</label>
+          <label for="gf-funny"><i class="fa-solid fa-face-grin-squint-tears" aria-hidden="true"></i> Funny</label>
+          <label for="gf-sleeping"><i class="fa-solid fa-bed" aria-hidden="true"></i> Sleeping</label>
+          <label for="gf-playful"><i class="fa-solid fa-volleyball" aria-hidden="true"></i> Playful</label>
+          <label for="gf-breeds"><i class="fa-solid fa-cat" aria-hidden="true"></i> Breeds</label>
         </div>
         <p class="count-note">Tip: click a photo to view it larger. Use the arrows to browse.</p>
 
@@ -109,168 +110,168 @@
           <figure class="tile fluffy big" id="p1">
             <a href="#lb-1">
               <img src="images/gallery/fluffy-calico.jpg" alt="A fluffy calico cat with a white, orange and black coat" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Calico cloud</strong><span>Fluffy cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile kittens" id="p2">
             <a href="#lb-2">
               <img src="images/gallery/kitten-tuxedo.jpg" alt="A black and white tuxedo kitten" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Tiny tuxedo</strong><span>Kittens</span></figcaption>
             </a>
           </figure>
           <figure class="tile funny tall" id="p3">
             <a href="#lb-3">
               <img src="images/gallery/funny-surprised.jpg" alt="A cat with a very surprised expression" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Wait, what?!</strong><span>Funny cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile sleeping" id="p4">
             <a href="#lb-4">
               <img src="images/gallery/sleep-loaf.jpg" alt="A cat resting in the loaf position" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>The perfect loaf</strong><span>Sleeping cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile playful" id="p5">
             <a href="#lb-5">
               <img src="images/gallery/play-mouse.jpg" alt="A cat pouncing on a toy mouse" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Gotcha!</strong><span>Playful cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile breeds tall" id="p6">
             <a href="#lb-6">
               <img src="images/gallery/breed-siamese-blue.jpg" alt="A blue-point Siamese cat" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Blue-point Siamese</strong><span>Different breeds</span></figcaption>
             </a>
           </figure>
           <figure class="tile kittens sleeping wide" id="p7">
             <a href="#lb-7">
               <img src="images/gallery/kittens-resting.jpg" alt="Two kittens resting close together" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Best friends</strong><span>Kittens</span></figcaption>
             </a>
           </figure>
           <figure class="tile funny" id="p8">
             <a href="#lb-8">
               <img src="images/gallery/funny-not-pleased.jpg" alt="A grumpy-looking cat" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Not amused</strong><span>Funny cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile fluffy breeds" id="p9">
             <a href="#lb-9">
               <img src="images/gallery/fluffy-ragdoll-young.jpg" alt="A fluffy young Ragdoll cat" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Young Ragdoll</strong><span>Fluffy cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile playful wide" id="p10">
             <a href="#lb-10">
               <img src="images/gallery/play-basket.jpg" alt="A cat playing in a wicker basket" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Basket bandit</strong><span>Playful cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile sleeping funny tall" id="p11">
             <a href="#lb-11">
               <img src="images/gallery/sleep-yawn.jpg" alt="A tabby cat yawning" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Big yawn</strong><span>Sleeping cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile kittens" id="p12">
             <a href="#lb-12">
               <img src="images/gallery/kitten-sfspca.jpg" alt="A small kitten looking at the camera" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Wide-eyed kitten</strong><span>Kittens</span></figcaption>
             </a>
           </figure>
           <figure class="tile breeds" id="p13">
             <a href="#lb-13">
               <img src="images/gallery/breed-british-tricolor.jpg" alt="A tricolour British Shorthair cat" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>British Shorthair</strong><span>Different breeds</span></figcaption>
             </a>
           </figure>
           <figure class="tile funny playful" id="p14">
             <a href="#lb-14">
               <img src="images/gallery/funny-catnip.jpg" alt="A cat enjoying catnip" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Catnip moment</strong><span>Funny cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile fluffy breeds big" id="p15">
             <a href="#lb-15">
               <img src="images/gallery/fluffy-ragdoll.jpg" alt="A large seal tabby colourpoint Ragdoll cat" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Seal-point Ragdoll</strong><span>Fluffy cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile kittens funny tall" id="p16">
             <a href="#lb-16">
               <img src="images/gallery/kitten-bear.jpg" alt="A kitten with its ears turned out sideways" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Airplane ears</strong><span>Kittens</span></figcaption>
             </a>
           </figure>
           <figure class="tile sleeping" id="p17">
             <a href="#lb-17">
               <img src="images/gallery/sleep-loafing.jpg" alt="A cat loafing with its paws tucked in" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Loaf mode</strong><span>Sleeping cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile playful" id="p18">
             <a href="#lb-18">
               <img src="images/gallery/play-fight.jpg" alt="Two cats play fighting" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Play fight</strong><span>Playful cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile breeds" id="p19">
             <a href="#lb-19">
               <img src="images/gallery/breed-abyssinian.jpg" alt="An Abyssinian cat with a ticked coat" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Abyssinian</strong><span>Different breeds</span></figcaption>
             </a>
           </figure>
           <figure class="tile breeds fluffy wide" id="p20">
             <a href="#lb-20">
               <img src="images/gallery/breed-calico-black.jpg" alt="A dark calico cat" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Dark calico</strong><span>Different breeds</span></figcaption>
             </a>
           </figure>
           <figure class="tile playful" id="p21">
             <a href="#lb-21">
               <img src="images/personalities/curious.jpg" alt="A cat climbing a tree" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Tree climber</strong><span>Playful cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile breeds wide" id="p22">
             <a href="#lb-22">
               <img src="images/homepage/cta.jpg" alt="A tabby cat walking through snow" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Snow day</strong><span>Different breeds</span></figcaption>
             </a>
           </figure>
           <figure class="tile fluffy" id="p23">
             <a href="#lb-23">
               <img src="images/general/eyes.jpg" alt="A close-up of a cat's eyes" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Golden eyes</strong><span>Fluffy cats</span></figcaption>
             </a>
           </figure>
           <figure class="tile funny kittens" id="p24">
             <a href="#lb-24">
               <img src="images/personalities/mischievous.jpg" alt="A black kitten in a cardboard box sticking its tongue out" loading="lazy">
-              <span class="zoom-ico" aria-hidden="true">⤢</span>
+              <span class="zoom-ico" aria-hidden="true"><i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i></span>
               <figcaption><strong>Box inspector</strong><span>Funny cats</span></figcaption>
             </a>
           </figure>
@@ -286,9 +287,9 @@
           <p>Want your own cat to be gallery-ready? Try these simple tricks.</p>
         </div>
         <div class="grid grid-3">
-          <div class="card icon-card"><span class="ico" aria-hidden="true">🌤️</span><h3>Use soft light</h3><p>Natural window light flatters fur and avoids the glowing eyes a flash can cause.</p></div>
-          <div class="card icon-card"><span class="ico" aria-hidden="true">🧎</span><h3>Get down low</h3><p>Shoot from your cat's eye level for a more personal, intimate photo.</p></div>
-          <div class="card icon-card"><span class="ico" aria-hidden="true">🪶</span><h3>Bring a toy</h3><p>A feather wand above the camera earns you alert ears and bright eyes.</p></div>
+          <div class="card icon-card"><span class="ico" aria-hidden="true"><i class="fa-solid fa-cloud-sun" aria-hidden="true"></i></span><h3>Use soft light</h3><p>Natural window light flatters fur and avoids the glowing eyes a flash can cause.</p></div>
+          <div class="card icon-card"><span class="ico" aria-hidden="true"><i class="fa-solid fa-arrows-down-to-line" aria-hidden="true"></i></span><h3>Get down low</h3><p>Shoot from your cat's eye level for a more personal, intimate photo.</p></div>
+          <div class="card icon-card"><span class="ico" aria-hidden="true"><i class="fa-solid fa-feather" aria-hidden="true"></i></span><h3>Bring a toy</h3><p>A feather wand above the camera earns you alert ears and bright eyes.</p></div>
         </div>
       </div>
     </section>
@@ -300,216 +301,216 @@
       <img src="images/gallery/fluffy-calico.jpg" alt="A fluffy calico cat with a white, orange and black coat" loading="lazy">
       <figcaption><strong>Calico cloud</strong>Fluffy cats · Photo 1 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p1" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-24" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-2" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p1" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-24" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-2" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-2" role="dialog" aria-label="Tiny tuxedo">
     <figure>
       <img src="images/gallery/kitten-tuxedo.jpg" alt="A black and white tuxedo kitten" loading="lazy">
       <figcaption><strong>Tiny tuxedo</strong>Kittens · Photo 2 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p2" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-1" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-3" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p2" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-1" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-3" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-3" role="dialog" aria-label="Wait, what?!">
     <figure>
       <img src="images/gallery/funny-surprised.jpg" alt="A cat with a very surprised expression" loading="lazy">
       <figcaption><strong>Wait, what?!</strong>Funny cats · Photo 3 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p3" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-2" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-4" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p3" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-2" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-4" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-4" role="dialog" aria-label="The perfect loaf">
     <figure>
       <img src="images/gallery/sleep-loaf.jpg" alt="A cat resting in the loaf position" loading="lazy">
       <figcaption><strong>The perfect loaf</strong>Sleeping cats · Photo 4 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p4" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-3" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-5" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p4" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-3" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-5" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-5" role="dialog" aria-label="Gotcha!">
     <figure>
       <img src="images/gallery/play-mouse.jpg" alt="A cat pouncing on a toy mouse" loading="lazy">
       <figcaption><strong>Gotcha!</strong>Playful cats · Photo 5 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p5" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-4" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-6" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p5" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-4" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-6" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-6" role="dialog" aria-label="Blue-point Siamese">
     <figure>
       <img src="images/gallery/breed-siamese-blue.jpg" alt="A blue-point Siamese cat" loading="lazy">
       <figcaption><strong>Blue-point Siamese</strong>Different breeds · Photo 6 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p6" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-5" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-7" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p6" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-5" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-7" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-7" role="dialog" aria-label="Best friends">
     <figure>
       <img src="images/gallery/kittens-resting.jpg" alt="Two kittens resting close together" loading="lazy">
       <figcaption><strong>Best friends</strong>Kittens · Photo 7 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p7" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-6" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-8" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p7" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-6" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-8" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-8" role="dialog" aria-label="Not amused">
     <figure>
       <img src="images/gallery/funny-not-pleased.jpg" alt="A grumpy-looking cat" loading="lazy">
       <figcaption><strong>Not amused</strong>Funny cats · Photo 8 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p8" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-7" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-9" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p8" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-7" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-9" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-9" role="dialog" aria-label="Young Ragdoll">
     <figure>
       <img src="images/gallery/fluffy-ragdoll-young.jpg" alt="A fluffy young Ragdoll cat" loading="lazy">
       <figcaption><strong>Young Ragdoll</strong>Fluffy cats · Photo 9 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p9" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-8" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-10" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p9" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-8" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-10" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-10" role="dialog" aria-label="Basket bandit">
     <figure>
       <img src="images/gallery/play-basket.jpg" alt="A cat playing in a wicker basket" loading="lazy">
       <figcaption><strong>Basket bandit</strong>Playful cats · Photo 10 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p10" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-9" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-11" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p10" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-9" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-11" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-11" role="dialog" aria-label="Big yawn">
     <figure>
       <img src="images/gallery/sleep-yawn.jpg" alt="A tabby cat yawning" loading="lazy">
       <figcaption><strong>Big yawn</strong>Sleeping cats · Photo 11 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p11" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-10" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-12" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p11" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-10" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-12" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-12" role="dialog" aria-label="Wide-eyed kitten">
     <figure>
       <img src="images/gallery/kitten-sfspca.jpg" alt="A small kitten looking at the camera" loading="lazy">
       <figcaption><strong>Wide-eyed kitten</strong>Kittens · Photo 12 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p12" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-11" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-13" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p12" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-11" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-13" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-13" role="dialog" aria-label="British Shorthair">
     <figure>
       <img src="images/gallery/breed-british-tricolor.jpg" alt="A tricolour British Shorthair cat" loading="lazy">
       <figcaption><strong>British Shorthair</strong>Different breeds · Photo 13 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p13" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-12" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-14" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p13" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-12" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-14" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-14" role="dialog" aria-label="Catnip moment">
     <figure>
       <img src="images/gallery/funny-catnip.jpg" alt="A cat enjoying catnip" loading="lazy">
       <figcaption><strong>Catnip moment</strong>Funny cats · Photo 14 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p14" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-13" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-15" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p14" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-13" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-15" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-15" role="dialog" aria-label="Seal-point Ragdoll">
     <figure>
       <img src="images/gallery/fluffy-ragdoll.jpg" alt="A large seal tabby colourpoint Ragdoll cat" loading="lazy">
       <figcaption><strong>Seal-point Ragdoll</strong>Fluffy cats · Photo 15 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p15" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-14" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-16" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p15" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-14" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-16" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-16" role="dialog" aria-label="Airplane ears">
     <figure>
       <img src="images/gallery/kitten-bear.jpg" alt="A kitten with its ears turned out sideways" loading="lazy">
       <figcaption><strong>Airplane ears</strong>Kittens · Photo 16 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p16" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-15" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-17" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p16" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-15" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-17" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-17" role="dialog" aria-label="Loaf mode">
     <figure>
       <img src="images/gallery/sleep-loafing.jpg" alt="A cat loafing with its paws tucked in" loading="lazy">
       <figcaption><strong>Loaf mode</strong>Sleeping cats · Photo 17 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p17" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-16" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-18" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p17" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-16" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-18" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-18" role="dialog" aria-label="Play fight">
     <figure>
       <img src="images/gallery/play-fight.jpg" alt="Two cats play fighting" loading="lazy">
       <figcaption><strong>Play fight</strong>Playful cats · Photo 18 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p18" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-17" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-19" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p18" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-17" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-19" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-19" role="dialog" aria-label="Abyssinian">
     <figure>
       <img src="images/gallery/breed-abyssinian.jpg" alt="An Abyssinian cat with a ticked coat" loading="lazy">
       <figcaption><strong>Abyssinian</strong>Different breeds · Photo 19 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p19" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-18" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-20" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p19" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-18" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-20" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-20" role="dialog" aria-label="Dark calico">
     <figure>
       <img src="images/gallery/breed-calico-black.jpg" alt="A dark calico cat" loading="lazy">
       <figcaption><strong>Dark calico</strong>Different breeds · Photo 20 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p20" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-19" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-21" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p20" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-19" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-21" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-21" role="dialog" aria-label="Tree climber">
     <figure>
       <img src="images/personalities/curious.jpg" alt="A cat climbing a tree" loading="lazy">
       <figcaption><strong>Tree climber</strong>Playful cats · Photo 21 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p21" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-20" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-22" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p21" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-20" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-22" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-22" role="dialog" aria-label="Snow day">
     <figure>
       <img src="images/homepage/cta.jpg" alt="A tabby cat walking through snow" loading="lazy">
       <figcaption><strong>Snow day</strong>Different breeds · Photo 22 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p22" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-21" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-23" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p22" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-21" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-23" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-23" role="dialog" aria-label="Golden eyes">
     <figure>
       <img src="images/general/eyes.jpg" alt="A close-up of a cat's eyes" loading="lazy">
       <figcaption><strong>Golden eyes</strong>Fluffy cats · Photo 23 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p23" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-22" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-24" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p23" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-22" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-24" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
   <div class="lightbox" id="lb-24" role="dialog" aria-label="Box inspector">
     <figure>
       <img src="images/personalities/mischievous.jpg" alt="A black kitten in a cardboard box sticking its tongue out" loading="lazy">
       <figcaption><strong>Box inspector</strong>Funny cats · Photo 24 of 24</figcaption>
     </figure>
-    <a class="lb-close" href="#p24" aria-label="Close">&times;</a>
-    <a class="lb-prev" href="#lb-23" aria-label="Previous photo">‹</a>
-    <a class="lb-next" href="#lb-1" aria-label="Next photo">›</a>
+    <a class="lb-close" href="#p24" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></a>
+    <a class="lb-prev" href="#lb-23" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></a>
+    <a class="lb-next" href="#lb-1" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
   </div>
 
   <!-- ================= FOOTER ================= -->
@@ -521,12 +522,12 @@
             <span class="logo-mark" aria-hidden="true"><span class="eyes"></span><span class="nose"></span></span>
             <span>The Cat Club</span>
           </a>
-          <p>A digital community for cat lovers — celebrating breeds, personalities and the everyday magic of living with cats.</p>
+          <p>A digital community for cat lovers, celebrating breeds, personalities and the everyday magic of living with cats.</p>
           <div class="socials" aria-label="Social media">
-            <a href="https://www.instagram.com/" aria-label="Instagram">IG</a>
-            <a href="https://www.facebook.com/" aria-label="Facebook">FB</a>
-            <a href="https://www.youtube.com/" aria-label="YouTube">YT</a>
-            <a href="https://www.pinterest.com/" aria-label="Pinterest">PI</a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
           </div>
         </div>
         <div>
@@ -558,11 +559,11 @@
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 The Cat Club. Made with HTML, CSS &amp; lots of purrs.</span>
-        <span>Photos: Wikimedia Commons contributors — <a href="about.html#credits">see credits</a></span>
+        <span>Photos: Wikimedia Commons contributors, <a href="about.html#credits">see credits</a></span>
       </div>
     </div>
   </footer>
 
-  <a class="to-top" href="#" aria-label="Back to top">↑</a>
+  <a class="to-top" href="#" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
 </body>
 </html>

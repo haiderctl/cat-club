@@ -1691,13 +1691,15 @@ tbody th { font-family: var(--font-head); color: var(--choc); }
     left: 0;
     bottom: 0;
     z-index: 150;
-    width: min(320px, 86vw);
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
     display: flex;
     flex-direction: column;
     gap: 18px;
     padding: 22px 22px 28px;
     background: var(--cream);
-    box-shadow: var(--shadow-lg);
     overflow-y: auto;
     transform: translateX(-105%);
     transition: transform 0.45s var(--ease);
@@ -1946,3 +1948,17 @@ label.card-link { cursor: pointer; display: inline-block; margin-top: 14px; }
 .to-top,
 .nav-close { font-size: 1.1rem; }
 .tile .zoom-ico { font-size: 0.85rem; color: var(--choc); }
+
+/* full-screen mobile menu */
+@media (max-width: 960px) {
+  .site-nav {
+    padding: 18px max(20px, calc((100% - 560px) / 2)) 28px;
+    background:
+      radial-gradient(circle at 100% 0, rgba(242, 198, 194, 0.55) 0, transparent 40%),
+      radial-gradient(circle at 0 100%, rgba(168, 181, 160, 0.45) 0, transparent 40%),
+      var(--cream);
+  }
+  .nav-head { padding-bottom: 14px; }
+  .nav-list > li > a { font-size: 1.1rem; padding: 13px 16px; }
+  .nav-overlay { display: none; }
+}
